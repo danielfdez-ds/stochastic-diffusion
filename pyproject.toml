@@ -7,7 +7,9 @@ authors = [
     { name = "Daniel Fernández", email = "295798876+danielfdez-ds@users.noreply.github.com" }
 ]
 requires-python = ">=3.13,<3.14"
-dependencies = []
+dependencies = [
+    "numpy>=2.5.5",
+]
 
 [build-system]
 requires = ["uv_build>=0.13.6,<0.14.0"]
